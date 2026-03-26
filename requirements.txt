@@ -1,6 +1,6 @@
 # use "pip show x" to see versions
 
-streamlit==1.41.1
+streamlit==1.54.0
 qdrant_client==1.13.2
 llama_index==0.12.12
 llama_index.llms.ollama==0.5.0
