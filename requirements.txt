@@ -8,5 +8,5 @@ llama_index.embeddings.huggingface==0.5.1
 llama_index.vector_stores.qdrant==0.4.3
 docx2txt==0.8
 torch==2.6.0
-transformers==4.48.1
+transformers==5.0.0rc3
 python-dotenv==1.0.1
